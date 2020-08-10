@@ -11,7 +11,7 @@ Welcome to the Rivendell Debian ARM Wiki. Over time we're documenting various gu
 **Administration**
 
 
-**Getting Further Help**
+**Getting Further Help**<br>
 [Rivendell Operations Guide (PDF)](http://www.rivendellaudio.org/ftpdocs/rivendell/docs/rog-2.18.0.pdf)
 [Rivendell Mailing List](http://caspian.paravelsystems.com/mailman/listinfo/)
 [Rivendell Github](https://github.com/ElvishArtisan/rivendell)
