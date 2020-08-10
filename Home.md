@@ -4,6 +4,7 @@ Welcome to the Rivendell Debian ARM Wiki. Over time we're documenting various gu
 
 
 **Set-Up**
+
 [Using External Storage](https://github.com/edgeradio993fm/rivendell/wiki/Using-External-Storage)
 
 
