@@ -13,3 +13,7 @@ Plug in your external drive to your system. Now we need to figure out what your 
 sudo apt install gnome-disk-utility
 ```
 In **Disks** you should see your external drive listed. Select it and you'll see all that disk's information. At this stage, you can choose to format your external drive. We recommend the **ext4** format or **exFAT** if you need Windows compatibility. A guide on doing this cane her found [here](https://linuxhint.com/gnome_disk_utility). The part we need to know is what the system has called the device. You can find this listed as **Device**. Our device has been listed as **/dev/sda1**. Make a note of that.
+
+Next, still using Disks, we need to tell the system to mount **/dev/sda1** to **/var/snd**. Click on the **Additional Partition Options** button, which looks like two cogs. Select **Edit Mount Options...**. Make sure **User Session Defaults** is switched off. Tick the **Mount at System Startup** option. Now in the **Mount Point** box enter **/var/snd**. Now click the **OK** button and enter your password.
+
+Now restart your device. Once restarted you can double-check if your external drive has mounted correctly using **Disks**. Select your drive and at the bottom of the information it should say **Mounted at /var/snd**.
