@@ -12,4 +12,4 @@ Plug in your external drive to your system. Now we need to figure out what your 
 ```bash
 sudo apt install gnome-disk-utility
 ```
-In **Disks** you should see your external drive listed. Select it and you'll see all that disk's information. At this stage, you can choose to format your external drive. We recommend the **ext4** format or **exFAT** if you need Windows compatibility. A guide on doing this cane her found [here](https://linuxhint.com/gnome_disk_utility). The part we need to know is the mount point. 
+In **Disks** you should see your external drive listed. Select it and you'll see all that disk's information. At this stage, you can choose to format your external drive. We recommend the **ext4** format or **exFAT** if you need Windows compatibility. A guide on doing this cane her found [here](https://linuxhint.com/gnome_disk_utility). The part we need to know is what the system has called the device. You can find this listed as **Device**. Our device has been listed as **/dev/sda1**. Make a note of that.
