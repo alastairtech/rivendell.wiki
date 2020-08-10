@@ -1,8 +1,15 @@
-Most of the time your MicroSD card won't provide anywhere near enough storage for you database of audio. We also don't recommend storing audio on the MicroSD card if you can help it. MicroSD has a finite life when it comes to read and writes, you may only get a couple of years usage or less from a standard MicroSD card. This guide will show you how to set up an external drive as your audio storage on Rivendell.
+Most of the time your MicroSD card won't provide anywhere near enough storage for your database of audio. We also don't recommend storing audio on the MicroSD card if you can help it. MicroSD has a finite life when it comes to read and writes, you may only get a couple of years usage or less from a standard MicroSD card. This guide will show you how to set up an external drive as your audio storage on Rivendell.
 
 A bit of housekeeping to start with. We need to make sure autofs is installed. This will make sure your external storage is mounted when you boot up your system.
 
 ```bash 
 sudo apt install autofs
 ```
+You may already be aware that Rivendell stores audio files in the **/var/snd** directory of your system. What we're going to do is point that directory to an external drive. In our example guide, we'll be using a 500GB Samsung T5 external SSD USB drive, which is located on our system here: **/dev/sda1**.
 
+Plug in your external drive to your system. Now we need to figure out what your system has called it. We recommend using **Gnome Disks** to find that information. You can normally find it under **System** or **Accessories**. Usually, it's called **Disks**. If it's not installed use the following command to install it.
+
+```bash
+sudo apt install gnome-disk-utility
+```
+In **Disks** you should see your external drive listed. Select it and you'll see all that disk's information. At this stage, you can choose to format your external drive. We recommend the **ext4** format or **exFAT** if you need Windows compatibility. A guide on doing this cane her found [here](https://linuxhint.com/gnome_disk_utility). The part we need to know is the mount point. 
