@@ -1,4 +1,10 @@
-Welcome to the Rivendell Debian ARM Wiki. Over time we're documenting various guides on how to get things done with your Rivendell install. We hope you find them useful. It's a work in progress. More will be added as we go.
+Welcome to the Rivendell Debian ARM Wiki. Over time we're documenting various guides on how to get things done with your Rivendell install. We hope you find them useful. It's a work in progress. More information will be added over time.
+
+**The Project**
+
+About The Project<br>
+Updates<br>
+Change Log<br>
 
 **Installation**
 
