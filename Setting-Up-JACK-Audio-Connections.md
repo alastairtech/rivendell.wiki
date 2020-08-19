@@ -1,7 +1,7 @@
 Rivendell supports the JACK Audio Connection Kit, which is a professional sound server daemon that provides real-time, low-latency connections for both audio and MIDI data between applications that use its API. The Debian installation doesn't currently 100% work out of the box with JACK. With some adjustments to the Rivendell service, you can use JACK just fine with the following instructions.
 
 **Warning**<br>
-This is not to be considered a long term fix for getting JACK to work with Rivendell. There are various reasons you wouldn't want to run the Rivendell Systemd Service as a non-root user. This workaround doesn't break Rivendell, but a better solution needs to be found. Also, pay attention to your samplerate and bit-depth settings in Rivendell and JACK. This can often cause problems with audio playback.
+This is not to be considered a long term fix for getting JACK to work with Rivendell. There are various reasons you wouldn't want to run the Rivendell Systemd Service as a non-root user. This workaround doesn't break the core functionality of Rivendell, but a better solution needs to be found. So far we have reports of dropboxes breaking when making this change. Also, pay attention to your sample-rate and bit-depth settings in Rivendell and JACK. This can often cause problems with audio playback.
 
 First, make sure you've enabled JACK in the **Rivendell Admin Panel** for the host.
 
