@@ -14,3 +14,9 @@ In **Disks** you should see your external drive listed. Select it and you'll see
 Next, still using **Disks**, we need to tell the system to mount your external drive to **/var/snd**. Click on the **Additional Partition Options** button, which looks like two cogs. Select **Edit Mount Options...**. Make sure **User Session Defaults** is switched off. Tick the **Mount at System Startup** option. Now in the **Mount Point** box enter **/var/snd**. Now click the **OK** button and enter your password.
 
 Now restart your device. Once restarted you can double-check if your external drive has mounted correctly using **Disks**. Select your drive and at the bottom of the information, it should say **Mounted at /var/snd**.
+
+If you run into issues importing audio into **RDLibrary**, this may be a permissions problem. You can run the following command in a terminal to adjust the pi user's permissions.
+
+```bash
+sudo chmod 775 /var/snd
+```
