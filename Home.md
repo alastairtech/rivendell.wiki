@@ -12,7 +12,7 @@ Change Log<br>
 **Set-Up**
 
 [Using External Storage](https://github.com/edgeradio993fm/rivendell/wiki/Using-External-Storage)<br>
-[Using Network Storage]()<br>
+[Using Network Storage](https://github.com/edgeradio993fm/rivendell/wiki/Using-Network-Storage)<br>
 [Setting Up JACK Audio Connections](https://github.com/edgeradio993fm/rivendell/wiki/Setting-Up-JACK-Audio-Connections)<br>
 Setting Up A Rivendell Workstation
 
