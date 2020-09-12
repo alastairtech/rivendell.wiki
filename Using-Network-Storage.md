@@ -25,5 +25,5 @@ If you get no errors it means everything worked fine. Now restart your Pi. This 
 If you encounter errors when importing audio to your library, you may need to change the permission of the **/var/snd folder using the following command in a terminal.
 
 ```bash
-sudo chmod 777 /var/snd
+sudo chmod 775 /var/snd
 ```
