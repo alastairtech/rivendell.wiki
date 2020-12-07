@@ -4,7 +4,7 @@ Welcome to the Rivendell Debian ARM Wiki. Over time we're documenting various gu
 
 [About The Project](https://github.com/edgeradio993fm/rivendell/wiki/About-The-Project)<br>
 [Project Updates](https://github.com/edgeradio993fm/rivendell/wiki/Updates)<br>
-Releases<br>
+[Releases](https://github.com/edgeradio993fm/rivendell/releases)<br>
 
 **Installation**
 
