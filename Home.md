@@ -8,7 +8,7 @@ Welcome to the Rivendell Debian ARM Wiki. Over time we're documenting various gu
 
 **Installation**
 
-Automated Installation<br>
+[Automated Installation](https://github.com/edgeradio993fm/rivendell/wiki/Automated-Installation)<br>
 Manual Installation Using Pre-compiled Packages<br>
 Compiling From Source<br>
 
