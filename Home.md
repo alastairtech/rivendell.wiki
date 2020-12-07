@@ -8,6 +8,9 @@ Change Log<br>
 
 **Installation**
 
+Automated Installation
+Manual Installation Using Pre-compiled Packages
+Compiling From Source
 
 **Set-Up**
 
