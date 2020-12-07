@@ -4,13 +4,13 @@ Welcome to the Rivendell Debian ARM Wiki. Over time we're documenting various gu
 
 [About The Project](https://github.com/edgeradio993fm/rivendell/wiki/About-The-Project)<br>
 [Project Updates](https://github.com/edgeradio993fm/rivendell/wiki/Updates)<br>
-Change Log<br>
+Releases<br>
 
 **Installation**
 
-Automated Installation
-Manual Installation Using Pre-compiled Packages
-Compiling From Source
+Automated Installation<br>
+Manual Installation Using Pre-compiled Packages<br>
+Compiling From Source<br>
 
 **Set-Up**
 
