@@ -2,7 +2,7 @@ Welcome to the Rivendell Debian ARM Wiki. Over time we're documenting various gu
 
 **The Project**
 
-About The Project<br>
+[About The Project](https://github.com/edgeradio993fm/rivendell/wiki/About-The-Project)<br>
 Updates<br>
 Change Log<br>
 
