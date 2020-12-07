@@ -1,0 +1,7 @@
+### March 2020 Update
+Thank you to all those who have contacted us over the past few months. It's nice to hear from everyone around the world who has tested or are using our images. We hope everything has been working as it should. A quick update on project developments. We've moved almost everything to Github and forked the main Rivendell code. We don't intend to make our own version of Rivendell. It's all about tracking the changes required to keep the software working on the Raspberry Pi (and Debian based systems) and being able to merge and generate updates more easily. 
+
+We are also releasing update packages and have an update repository available for Raspberry Pi (armfh) and Debian (amd64) systems, which will help and keep everything up to date more easily. There is also a new one command installation method, which will install Rivendell with a blank database with minimal to no configuration necessary. You can find all the details and to downloads by using the links below. If you're looking for the most up to date information and releases, you should keep an eye on our Github page.
+
+### June 2019 Update
+Mid 2019 saw Rivendell receive some big updates and well as the brand new Raspberry Pi 4. We have been noodling away behind the scenes testing. Finally we're happy to put out a brand new Rivendell 3 Raspbian Buster image for download. These are stand alone images with Rivendell working out of the box. No configuration necessary. They can be modified easily for specific needs. We hope you find them useful.
