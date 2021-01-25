@@ -9,7 +9,15 @@ Plug in your external drive to your system. Now we need to edit the external dri
 ```bash
 sudo apt install gnome-disk-utility
 ```
-In **Disks** you should see your external drive listed. Select it and you'll see all that disk's information. At this stage, you can choose to format your external drive. We recommend the **ext4** format or **exFAT** if you need Windows compatibility. A guide on doing this can be found [here](https://linuxhint.com/gnome_disk_utility).
+In **Disks** you should see your external drive listed. Select it and you'll see all that disk's information. At this stage, you can choose to format your external drive. We recommend the **ext4** format or **exFAT** if you need Windows compatibility. A guide on doing this can be found [here](https://itsfoss.com/format-exfat-linux/).
+
+**Note**<br>
+The exFAT file system support is a relatively new addition to the Linux Kernel. If you don't have it as a format option you can install the exFAT tools using the following commands. You may need to reboot to fully complete the install.
+
+```bash
+sudo apt-get install exfat-fuse
+sudo apt-get install exfat-utils
+```
 
 Next, still using **Disks**, we need to tell the system to mount your external drive to **/var/snd**. Click on the **Additional Partition Options** button, which looks like two cogs. Select **Edit Mount Options...**. Make sure **User Session Defaults** is switched off. Tick the **Mount at System Startup** option. Now in the **Mount Point** box enter **/var/snd**. Now click the **OK** button and enter your password.
 
