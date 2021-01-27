@@ -19,6 +19,7 @@ Compiling From Source<br>
 [Using Network Storage](https://github.com/edgeradio993fm/rivendell/wiki/Using-Network-Storage)<br>
 [Setting Up JACK Audio Connections](https://github.com/edgeradio993fm/rivendell/wiki/Setting-Up-JACK-Audio-Connections)<br>
 Setting Up A Rivendell Workstation
+[Resetting Audio Cards](https://github.com/edgeradio993fm/rivendell/wiki/Resetting-Audio-Cards)
 
 **Administration**
 
