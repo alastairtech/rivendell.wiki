@@ -23,7 +23,7 @@ Setting Up A Rivendell Workstation<br>
 
 **Administration**
 
-Coming soon...
+[Database Backup](https://github.com/edgeradio993fm/rivendell/wiki/Database-Backup)<br>
 
 **Getting Further Help**
 
