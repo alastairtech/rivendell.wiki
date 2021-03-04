@@ -19,7 +19,7 @@ Copy and paste the below script into the terminal window. In this script we've a
 
 ```
 #!/bin/bash
-# Database Backup & Moving Script
+# Rivendell Database Backup Script
 
 echo Backing Up The Rivendell Database
 echo Please Wait...
