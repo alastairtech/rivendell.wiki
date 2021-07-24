@@ -4,7 +4,7 @@ Make sure you have **wget** and **curl** installed before running the install pr
 
 Run this command in a terminal to start the automated install process.
 ```bash
-curl -L https://7edg.org/rdinstall/install.sh | sudo bash
+curl -L https://raw.githubusercontent.com/edgeradio993fm/scripts/master/install.sh | sudo bash
 ```
 Post install you should run **rdadmin** to generate/configure your host settings.
 ***
