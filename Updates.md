@@ -1,4 +1,11 @@
-### December 2020
+### November 2021 - Rivendell 4 Beta
+Hello friends. While we've done our best to keep Rivendell on ARM packages up to date, there's another big release on the horizon. Rivendell 4 will bring many much needed improvements to the system along with some core technology updates. From our ARM devices side we'll provide a base pre-configured Raspberry Pi image for download with other ARM systems using the install script on their Debian based systems.
+
+We've decided to only release ARM64 packages from version 4. This won't affect those that use the (yet to be released) new pre-configured Raspberry Pi image. We will provide upgrade path documentation from version 3 to 4 upon release. As previously mentioned, there will be no more AMD64 version from us. With the release of version 4 there will be official packages from Paravel Systems for Debian Bullseye and Ubuntu Studio LTS. That means we'll concentrate on testing and releasing the ARM64 packages.
+
+More details and test images to follow...
+
+### December 2020 Update
 Updates to the core code have been infrequent over the second half of 2020. There may be one last major release for the year. A couple of decisions have been made from our end. We're discontinuing the AMD64 package and removing the per-configured Raspberry Pi image. Now that the ARM packages we supply are no longer specific to the Raspberry Pi, it seems unnecessary to continue to update the per-configured image. The automated install script will take care of the installation of Rivendell on any Debian Buster based system, which is available for 99% of the ARM based Linux computers on the market.
 
 ### March 2020 Update
