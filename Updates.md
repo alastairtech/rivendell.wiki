@@ -3,7 +3,13 @@ Hello friends. While we've done our best to keep Rivendell on ARM packages up to
 
 We've decided to only release ARM64 packages from version 4. This won't affect those that use the (yet to be released) new pre-configured Raspberry Pi image. We will provide upgrade path documentation from version 3 to 4 upon release. As previously mentioned, there will be no more AMD64 version from us. With the release of version 4 there will be official packages from Paravel Systems for Debian Bullseye and Ubuntu Studio LTS. That means we'll concentrate on testing and releasing the ARM64 packages.
 
-More details and test images to follow...
+#### New Installation
+
+##### THIS IS FOR TESTING ONLY. DO NOT INSTALL ON A RIVENDELL MACHINE YOU USE IN PRODUCTION!
+
+```bash
+curl -L https://raw.githubusercontent.com/edgeradio993fm/scripts/master/install4.sh | sudo bash
+```
 
 ### December 2020 Update
 Updates to the core code have been infrequent over the second half of 2020. There may be one last major release for the year. A couple of decisions have been made from our end. We're discontinuing the AMD64 package and removing the per-configured Raspberry Pi image. Now that the ARM packages we supply are no longer specific to the Raspberry Pi, it seems unnecessary to continue to update the per-configured image. The automated install script will take care of the installation of Rivendell on any Debian Buster based system, which is available for 99% of the ARM based Linux computers on the market.
