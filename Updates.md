@@ -7,7 +7,7 @@ We've decided to only release ARM64 packages from version 4. This won't affect t
 
 ##### THIS IS FOR TESTING ONLY. DO NOT INSTALL ON A RIVENDELL MACHINE YOU USE IN PRODUCTION!
 
-There is only an ARM64 package available. You can download either Raspberry Pi OS AMR64 or DietPi Debian Bullseye images below to test.<p>
+There is only an ARM64 package available. You can download either Raspberry Pi OS ARM64 or DietPi Debian Bullseye images below to test.<p>
 
 Raspberry Pi OS: [Download](https://downloads.raspberrypi.org/raspios_arm64/images/raspios_arm64-2021-11-08/2021-10-30-raspios-bullseye-arm64.zip)<br>
 DietPI: [Download](https://dietpi.com/downloads/images/DietPi_RPi-ARMv8-Bullseye.7z)
