@@ -17,6 +17,7 @@ Compiling From Source<br>
 
 [Using External Storage](https://github.com/edgeradio993fm/rivendell/wiki/Using-External-Storage)<br>
 [Using Network Storage](https://github.com/edgeradio993fm/rivendell/wiki/Using-Network-Storage)<br>
+[Using An External Database Server](https://github.com/edgeradio993fm/rivendell/wiki/Using-An-External-Database-Server)<br>
 [Setting Up JACK Audio Connections](https://github.com/edgeradio993fm/rivendell/wiki/Setting-Up-JACK-Audio-Connections)<br>
 Setting Up A Rivendell Workstation<br>
 [Resetting Audio Cards](https://github.com/edgeradio993fm/rivendell/wiki/Resetting-Audio-Cards)
